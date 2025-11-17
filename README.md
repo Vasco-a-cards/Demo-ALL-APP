@@ -1,21 +1,16 @@
 # 🏥 Collaborative Health Management App
 
-> A comprehensive mobile healthcare solution designed for elderly care coordination between patients, caregivers, and family members.
-
-[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter)](https://flutter.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-Enabled-FFCA28?logo=firebase)](https://firebase.google.com)
-[![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart)](https://dart.dev)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+> A comprehensive mobile healthcare solution designed for Alzheimer care coordination between patients, caregivers, and family members.
 
 ## 📋 Overview
 
-This is a **production-ready MVP** of a collaborative health management platform that empowers elderly patients and their care networks to coordinate medical care, track medications, monitor health metrics, and communicate effectively—all within a unified mobile experience.
+This is a **MVP** of a collaborative health management platform that empowers Alzheimer patients and their care networks to coordinate medical care, track medications, monitor health metrics, and communicate effectively—all within a unified mobile experience.
 
 Built with **Flutter** and **Firebase**, the app features an offline-first architecture, real-time synchronization, and sophisticated medication scheduling capabilities that rival commercial healthcare applications.
 
 ### 🎯 Target Audience
 
-- **Elderly Patients** - Primary users requiring health monitoring and medication management
+- **Alzheimer Patients** - Primary users requiring health monitoring and medication management
 - **Caregivers** - Professional or family caregivers coordinating patient care
 - **Family Members** - Relatives staying informed and involved in care decisions
 
@@ -183,17 +178,6 @@ feature/
 
 ---
 
-## 📊 Project Statistics
-
-- **237 Dart files** - Well-organized codebase
-- **37+ screens** - Complete user journey coverage
-- **9 feature modules** - Highly modular architecture
-- **37+ routes** - Comprehensive navigation
-- **14 Firestore collections** - Rich data model
-- **6 local database tables** - Robust offline support
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -204,57 +188,6 @@ feature/
 - **Android Studio** / **Xcode** (for platform-specific builds)
 - **Git**
 
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/Demo-ALL-APP.git
-   cd Demo-ALL-APP
-   ```
-
-2. **Install dependencies**
-   ```bash
-   flutter pub get
-   ```
-
-3. **Generate code** (Freezed, JSON serializable, etc.)
-   ```bash
-   flutter pub run build_runner build --delete-conflicting-outputs
-   ```
-
-4. **Firebase Setup**
-   - Create a Firebase project at [Firebase Console](https://console.firebase.google.com)
-   - Enable Authentication (Email/Password, Google, Apple)
-   - Create a Firestore database
-   - Download and configure `google-services.json` (Android) and `GoogleService-Info.plist` (iOS)
-   - Run `flutterfire configure` to generate `firebase_options.dart`
-
-5. **Run the app**
-   ```bash
-   flutter run
-   ```
-
-### Development Mode with Emulators
-
-For local development without cloud dependencies:
-
-1. **Install Firebase Emulators**
-   ```bash
-   npm install -g firebase-tools
-   firebase init emulators
-   ```
-
-2. **Start emulators**
-   ```bash
-   firebase emulators:start
-   ```
-
-3. **Enable development mode** in the app configuration
-   - Set `DEVELOPMENT = true` in environment config
-   - The app will auto-connect to local emulators
-   - Auto-login feature available for faster testing
-
----
 
 ## 💡 Technical Highlights for Developers
 
@@ -358,9 +291,8 @@ This project demonstrates expertise in:
 
 For inquiries about this project or collaboration opportunities:
 
-- **GitHub**: [Your GitHub Profile]
-- **LinkedIn**: [Your LinkedIn Profile]
-- **Email**: [Your Email]
+- **LinkedIn**: www.linkedin.com/in/vasco0c
+- **Email**: vasco.cardoso0@gmail.com
 
 ---
 
